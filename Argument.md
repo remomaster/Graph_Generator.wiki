@@ -12,3 +12,5 @@ Folgende Argumente sind verfügbar:
 - '-a S' Der Graph ist Zyklisch, wenn *S* = *ON* und Azyklisch, wenn *S* = *OFF*
 - '-t' Der Graph ist ein Tree
 - '-f F' Für das Format sind die Werte *AL* für Adjazenzlisten, *AM* für Adjazenzmatrix und *SOI* für das SOI-Format erlaubt
+
+Es ist möglich Widersprüchliche Argumente anzugeben. Bitte beachtet, dass sich nicht alle Argumente kombinieren lassen.
